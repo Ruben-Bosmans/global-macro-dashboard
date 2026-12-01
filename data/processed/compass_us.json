@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "timestamp": "2026-11-30",
+  "timestamp": "2026-12-01",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -470,35 +470,35 @@
   "validation": {
     "credit_spread_10y_2y": {
       "label": "Yield Curve (10Y-2Y)",
-      "value": 0.25,
+      "value": 0.19,
       "unit": "%",
-      "status": "Inverted",
-      "signal": -1,
-      "duration_months": 24
+      "status": "Flat",
+      "signal": 0,
+      "duration_months": 1
     },
     "credit_us_hy_oas": {
       "label": "US HY Spreads",
-      "value": 3.77,
+      "value": 3.68,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
-      "duration_months": 37
+      "duration_months": 36
     },
     "credit_us_ig_oas": {
       "label": "US IG Spreads",
-      "value": 0.99,
+      "value": 0.97,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
-      "duration_months": 37
+      "duration_months": 36
     },
     "vix": {
       "label": "VIX (market fear)",
-      "value": 23.78,
+      "value": 20.59,
       "unit": "idx",
       "status": "Elevated",
       "signal": 0,
-      "duration_months": 2
+      "duration_months": 3
     },
     "real_rate_us": {
       "label": "US Real Rate",
@@ -510,7 +510,7 @@
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.5036,
+      "value": 0.5015,
       "unit": "ratio",
       "status": "Stable",
       "signal": 0,

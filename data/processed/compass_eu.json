@@ -1,6 +1,6 @@
 {
   "region": "EU",
-  "timestamp": "2026-11-30",
+  "timestamp": "2026-12-01",
   "growth": {
     "direction": 0,
     "direction_label": "Flat",
@@ -476,7 +476,7 @@
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
-      "duration_months": 37
+      "duration_months": 36
     },
     "real_rate_de": {
       "label": "Real Rate DE",
@@ -488,7 +488,7 @@
     },
     "ecb_euribor_3m": {
       "label": "Euribor 3M",
-      "value": 2.635,
+      "value": 2.788,
       "unit": "%",
       "status": "Rising",
       "signal": 0
