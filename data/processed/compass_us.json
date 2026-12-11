@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "timestamp": "2026-12-10",
+  "timestamp": "2026-12-11",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -15,26 +15,26 @@
     }
   },
   "inflation": {
-    "direction": 0,
-    "direction_label": "Flat",
+    "direction": 1,
+    "direction_label": "Rising",
     "indicator": "CPI US YoY%",
-    "value": 4.08,
-    "change_3m": 0.094,
-    "date": "2026-10-01T00:00:00"
+    "value": 3.73,
+    "change_3m": 0.286,
+    "date": "2026-11-01T00:00:00"
   },
   "quadrant": {
-    "number": 0,
-    "label": "Transition",
-    "description": "No clear regime",
+    "number": 2,
+    "label": "Overheating",
+    "description": "Growth rising, inflation rising",
     "stability_months": 0
   },
   "asset_signals": {
     "Equities (growth)": 0,
     "Equities (defensive)": 0,
-    "Gov. Bonds": 0,
+    "Gov. Bonds": -1,
     "Corp. Bonds": 0,
-    "Commodities": 0,
-    "Gold": 0,
+    "Commodities": 1,
+    "Gold": 1,
     "Cash": 0,
     "Crypto": 0
   },
@@ -111,10 +111,10 @@
     },
     {
       "date": "2022-02",
-      "quadrant": 3,
-      "label": "Stagflation",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": -1,
-      "inflation_dir": 1
+      "inflation_dir": 0
     },
     {
       "date": "2022-03",
@@ -125,10 +125,10 @@
     },
     {
       "date": "2022-04",
-      "quadrant": 0,
-      "label": "Transition",
+      "quadrant": 4,
+      "label": "Recession",
       "growth_dir": -1,
-      "inflation_dir": 0
+      "inflation_dir": -1
     },
     {
       "date": "2022-05",
@@ -212,7 +212,7 @@
       "quadrant": 0,
       "label": "Transition",
       "growth_dir": 0,
-      "inflation_dir": -1
+      "inflation_dir": 0
     },
     {
       "date": "2023-05",
@@ -226,7 +226,7 @@
       "quadrant": 0,
       "label": "Transition",
       "growth_dir": 0,
-      "inflation_dir": 0
+      "inflation_dir": -1
     },
     {
       "date": "2023-07",
@@ -237,10 +237,10 @@
     },
     {
       "date": "2023-08",
-      "quadrant": 1,
-      "label": "Goldilocks",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": 1,
-      "inflation_dir": -1
+      "inflation_dir": 0
     },
     {
       "date": "2023-09",
@@ -279,10 +279,10 @@
     },
     {
       "date": "2024-02",
-      "quadrant": 0,
-      "label": "Transition",
+      "quadrant": 1,
+      "label": "Goldilocks",
       "growth_dir": 1,
-      "inflation_dir": 0
+      "inflation_dir": -1
     },
     {
       "date": "2024-03",
@@ -300,10 +300,10 @@
     },
     {
       "date": "2024-05",
-      "quadrant": 1,
-      "label": "Goldilocks",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": 1,
-      "inflation_dir": -1
+      "inflation_dir": 0
     },
     {
       "date": "2024-06",
@@ -317,7 +317,7 @@
       "quadrant": 0,
       "label": "Transition",
       "growth_dir": 0,
-      "inflation_dir": 0
+      "inflation_dir": 1
     },
     {
       "date": "2024-08",
@@ -331,14 +331,14 @@
       "quadrant": 0,
       "label": "Transition",
       "growth_dir": 0,
-      "inflation_dir": 1
+      "inflation_dir": 0
     },
     {
       "date": "2024-10",
-      "quadrant": 0,
-      "label": "Transition",
+      "quadrant": 1,
+      "label": "Goldilocks",
       "growth_dir": 1,
-      "inflation_dir": 0
+      "inflation_dir": -1
     },
     {
       "date": "2024-11",
@@ -349,10 +349,10 @@
     },
     {
       "date": "2024-12",
-      "quadrant": 1,
-      "label": "Goldilocks",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": 1,
-      "inflation_dir": -1
+      "inflation_dir": 0
     },
     {
       "date": "2025-01",
@@ -363,10 +363,10 @@
     },
     {
       "date": "2025-02",
-      "quadrant": 0,
-      "label": "Transition",
+      "quadrant": 2,
+      "label": "Overheating",
       "growth_dir": 1,
-      "inflation_dir": 0
+      "inflation_dir": 1
     },
     {
       "date": "2025-03",
@@ -384,10 +384,10 @@
     },
     {
       "date": "2025-05",
-      "quadrant": 3,
-      "label": "Stagflation",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": -1,
-      "inflation_dir": 1
+      "inflation_dir": 0
     },
     {
       "date": "2025-06",
@@ -415,7 +415,7 @@
       "quadrant": 0,
       "label": "Transition",
       "growth_dir": 0,
-      "inflation_dir": 0
+      "inflation_dir": 1
     },
     {
       "date": "2025-10",
@@ -440,10 +440,10 @@
     },
     {
       "date": "2026-01",
-      "quadrant": 2,
-      "label": "Overheating",
+      "quadrant": 0,
+      "label": "Transition",
       "growth_dir": 1,
-      "inflation_dir": 1
+      "inflation_dir": 0
     },
     {
       "date": "2026-02",
@@ -470,7 +470,7 @@
   "validation": {
     "credit_spread_10y_2y": {
       "label": "Yield Curve (10Y-2Y)",
-      "value": 0.14,
+      "value": 0.15,
       "unit": "%",
       "status": "Flat",
       "signal": 0,
@@ -478,7 +478,7 @@
     },
     "credit_us_hy_oas": {
       "label": "US HY Spreads",
-      "value": 3.6,
+      "value": 3.65,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
@@ -494,7 +494,7 @@
     },
     "vix": {
       "label": "VIX (market fear)",
-      "value": 21.06,
+      "value": 26.23,
       "unit": "idx",
       "status": "Elevated",
       "signal": 0,
@@ -510,7 +510,7 @@
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.5244,
+      "value": 0.5249,
       "unit": "ratio",
       "status": "Stable",
       "signal": 0,
