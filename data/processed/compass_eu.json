@@ -1,6 +1,6 @@
 {
   "region": "EU",
-  "timestamp": "2026-12-11",
+  "timestamp": "2026-12-12",
   "growth": {
     "direction": 0,
     "direction_label": "Flat",
@@ -472,7 +472,7 @@
     },
     "credit_eu_hy_oas": {
       "label": "EU HY Spreads",
-      "value": 3.59,
+      "value": 3.61,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
