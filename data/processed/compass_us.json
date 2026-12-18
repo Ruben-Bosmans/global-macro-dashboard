@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "timestamp": "2026-12-17",
+  "timestamp": "2026-12-18",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -470,7 +470,7 @@
   "validation": {
     "credit_spread_10y_2y": {
       "label": "Yield Curve (10Y-2Y)",
-      "value": 0.19,
+      "value": 0.18,
       "unit": "%",
       "status": "Flat",
       "signal": 0,
@@ -478,7 +478,7 @@
     },
     "credit_us_hy_oas": {
       "label": "US HY Spreads",
-      "value": 3.91,
+      "value": 3.89,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
@@ -494,7 +494,7 @@
     },
     "vix": {
       "label": "VIX (market fear)",
-      "value": 22.12,
+      "value": 20.38,
       "unit": "idx",
       "status": "Elevated",
       "signal": 0,
@@ -510,10 +510,10 @@
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.5306,
+      "value": 0.5128,
       "unit": "ratio",
-      "status": "Stable",
-      "signal": 0,
+      "status": "Falling",
+      "signal": 1,
       "duration_months": 0
     }
   }
