@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "timestamp": "2026-12-20",
+  "timestamp": "2026-12-21",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -494,7 +494,7 @@
     },
     "vix": {
       "label": "VIX (market fear)",
-      "value": 17.39,
+      "value": 17.71,
       "unit": "idx",
       "status": "Calm",
       "signal": 1,
@@ -510,7 +510,7 @@
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.5037,
+      "value": 0.5016,
       "unit": "ratio",
       "status": "Falling",
       "signal": 1,

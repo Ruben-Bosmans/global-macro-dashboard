@@ -1,6 +1,6 @@
 {
   "region": "Global",
-  "timestamp": "2026-12-20",
+  "timestamp": "2026-12-21",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -464,23 +464,23 @@
   "validation": {
     "dxy": {
       "label": "Dollar Index (DXY)",
-      "value": 106.29,
+      "value": 106.21,
       "unit": "idx",
-      "status": "Rising",
-      "signal": -1,
+      "status": "Stable",
+      "signal": 0,
       "duration_months": 0
     },
     "gold": {
       "label": "Gold (USD/oz)",
-      "value": 3678.0,
+      "value": 3662.0,
       "unit": "USD",
-      "status": "Falling",
-      "signal": -1,
+      "status": "Stable",
+      "signal": 0,
       "duration_months": 0
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.5037,
+      "value": 0.5016,
       "unit": "ratio",
       "status": "Falling",
       "signal": 1,
@@ -496,7 +496,7 @@
     },
     "vix": {
       "label": "VIX",
-      "value": 17.4,
+      "value": 17.7,
       "unit": "idx",
       "status": "Calm",
       "signal": 1,
