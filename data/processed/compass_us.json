@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "timestamp": "2026-12-31",
+  "timestamp": "2027-01-01",
   "growth": {
     "direction": 1,
     "direction_label": "Rising",
@@ -478,11 +478,11 @@
     },
     "credit_us_hy_oas": {
       "label": "US HY Spreads",
-      "value": 3.51,
+      "value": 3.56,
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
-      "duration_months": 37
+      "duration_months": 36
     },
     "credit_us_ig_oas": {
       "label": "US IG Spreads",
@@ -490,11 +490,11 @@
       "unit": "bps",
       "status": "Normal",
       "signal": 1,
-      "duration_months": 37
+      "duration_months": 36
     },
     "vix": {
       "label": "VIX (market fear)",
-      "value": 16.82,
+      "value": 17.69,
       "unit": "idx",
       "status": "Calm",
       "signal": 1,
@@ -510,7 +510,7 @@
     },
     "gold_sp500_ratio": {
       "label": "Gold / S&P 500 Ratio",
-      "value": 0.4872,
+      "value": 0.495,
       "unit": "ratio",
       "status": "Stable",
       "signal": 0,
